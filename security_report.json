@@ -1,0 +1,22 @@
+[
+  {
+    "IP Address":"10.252.138.217",
+    "Device Type":"Mobile \/ Server",
+    "OS Guess":"Linux \/ Modern OS",
+    "Risk Level":"LOW",
+    "Open Ports Count":0,
+    "Attack Surface Impact":"Low Attack Surface",
+    "Firewall Action":"ALLOW",
+    "Last Scan":"2026-02-21 08:24:53"
+  },
+  {
+    "IP Address":"10.252.138.70",
+    "Device Type":"Mobile \/ Server",
+    "OS Guess":"Linux \/ Modern OS",
+    "Risk Level":"LOW",
+    "Open Ports Count":0,
+    "Attack Surface Impact":"Low Attack Surface",
+    "Firewall Action":"ALLOW",
+    "Last Scan":"2026-02-21 08:24:53"
+  }
+]

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SentinelNet – Network Security Intelligence Platform</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <script>
+    if (localStorage.getItem("loggedIn") !== "true") {
+      window.location.href = "login.html";
+    }
+  </script>
+</head>
+
+<body>
+
+<header class="header">
+  <h1>🔐 SentinelNet SOC Dashboard</h1>
+  <p>Live Network Snapshot (Last Scan: <span id="scanTime"></span>)</p>
+  <button onclick="logout()">Logout</button>
+</header>
+
+<!-- ===== NAV TABS ===== -->
+<div class="tabs">
+  <button onclick="showTab('overview')">Overview</button>
+  <button onclick="showTab('graphs')">Graphs</button>
+  <button onclick="showTab('threat')">Threat Intel</button>
+  <button onclick="showTab('devices')">Devices</button>
+</div>
+
+<!-- ===== OVERVIEW ===== -->
+<section id="overview" class="tab-section">
+  <div id="summary">
+    <div class="card" id="totalDevices">Total Devices: 0</div>
+    <div class="card" id="highRisk">High Risk: 0</div>
+    <div class="card" id="blocked">Blocked: 0</div>
+  </div>
+</section>
+
+<!-- ===== GRAPHS ===== -->
+<section id="graphs" class="tab-section hidden">
+  <div class="grid">
+    <div class="panel">
+      <h3>Risk Distribution</h3>
+      <canvas id="riskChart"></canvas>
+    </div>
+    <div class="panel">
+      <h3>Open Ports Exposure</h3>
+      <canvas id="portChart"></canvas>
+    </div>
+  </div>
+</section>
+<!-- ===== THREAT INTEL ===== -->
+<section id="threat" class="tab-section hidden">
+  <div class="panel">
+    <h3>Threat Intelligence</h3>
+    <ul id="threatIntel"></ul>
+  </div>
+</section>
+
+<!-- ===== DEVICES TABLE ===== -->
+<section id="devices" class="tab-section hidden">
+  <table>
+    <thead>
+      <tr>
+        <th>IP Address</th>
+        <th>Device Type</th>
+        <th>OS Guess</th>
+        <th>Risk</th>
+        <th>Open Ports</th>
+        <th>Attack Surface</th>
+        <th>Firewall</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+  </table>
+</section>
+
+<script src="script.js"></script>
+
+<script>
+function logout() {
+  localStorage.removeItem("loggedIn");
+  window.location.href = "login.html";
+}
+</script>
+
+</body>
+</html>

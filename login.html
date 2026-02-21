@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login | SentinelNet – Network Security Intelligence Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="auth-container">
+  <h2>SentinelNet Login</h2>
+  <p class="auth-sub">Network Security Intelligence Platform</p>
+
+  <input type="text" id="user" placeholder="Username">
+  <input type="password" id="pass" placeholder="Password">
+
+  <button onclick="login()">Login</button>
+</div>
+
+<script>
+function login() {
+  const username = document.getElementById("user").value;
+  const password = document.getElementById("pass").value;
+
+  // 🔐 Hardcoded credentials (demo purpose)
+  if (username === "admin" && password === "admin123") {
+    localStorage.setItem("loggedIn", "true");
+    window.location.href = "index.html";
+  } else {
+    alert("Invalid username or password");
+  }
+}
+</script>
+
+</body>
+</html>

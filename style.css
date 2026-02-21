@@ -1,0 +1,200 @@
+body {
+  margin: 0;
+  font-family: Segoe UI, Arial;
+  background: radial-gradient(circle, #020617, #000);
+  color: #e5e7eb;
+}
+
+.header {
+  background: linear-gradient(135deg, #0ea5e9, #1e3a8a);
+  padding: 20px;
+  text-align: center;
+  position: relative;
+}
+
+.header button {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: transparent;
+  color: white;
+  border: 1px solid #38bdf8;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+#summary {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 16px;
+  margin: 20px;
+}
+
+.card {
+  background: rgba(15,23,42,0.9);
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.controls {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.controls button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  margin: 5px;
+  border-radius: 8px;
+}
+
+table {
+  width: 95%;
+  margin: auto;
+  border-collapse: collapse;
+}
+
+th {
+  background: #020617;
+  color: #38bdf8;
+  padding: 10px;
+}
+
+td {
+  padding: 10px;
+  text-align: center;
+}
+
+.high { background: rgba(239,68,68,0.25); }
+.medium { background: rgba(250,204,21,0.25); }
+.low { background: rgba(34,197,94,0.25); }
+
+/* Firewall labels */
+.fw {
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.fw-block {
+  background: rgba(239,68,68,0.25);
+  color: #fecaca;
+  border: 1px solid rgba(239,68,68,0.6);
+}
+
+.fw-allow {
+  background: rgba(34,197,94,0.25);
+  color: #bbf7d0;
+  border: 1px solid rgba(34,197,94,0.6);
+}
+
+/* Auth pages */
+.auth-container {
+  width: 350px;
+  margin: 120px auto;
+  background: rgba(15,23,42,0.9);
+  padding: 30px;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.auth-container input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  background: #020617;
+  border: 1px solid #1e293b;
+  color: white;
+  border-radius: 6px;
+}
+
+.auth-container button {
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(135deg,#0ea5e9,#2563eb);
+  border: none;
+  color: white;
+  border-radius: 8px;
+  font-weight: bold;
+}
+/* =========================
+   TAB NAVIGATION
+========================= */
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 18px;
+}
+
+.tabs button {
+  background: rgba(2,6,23,0.9);
+  color: #38bdf8;
+  border: 1px solid #38bdf8;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.tabs button:hover {
+  background: #0ea5e9;
+  color: #020617;
+}
+
+/* =========================
+   TAB SECTIONS
+========================= */
+.tab-section {
+  margin: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+/* =========================
+   PANELS (Graphs, Intel, Map)
+========================= */
+.panel {
+  background: rgba(15,23,42,0.9);
+  padding: 20px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+}
+
+.panel h3 {
+  margin-top: 0;
+  color: #38bdf8;
+}
+
+/* =========================
+   GRID FOR GRAPHS
+========================= */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* =========================
+   THREAT INTEL
+========================= */
+#threatIntel {
+  list-style: none;
+  padding-left: 0;
+}
+
+#threatIntel li {
+  background: rgba(239,68,68,0.2);
+  border-left: 4px solid #ef4444;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
